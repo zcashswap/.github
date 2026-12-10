@@ -1,12 +1,12 @@
-<img src="https://zcashswap.app/assets/logo/mark-192.png" alt="zcash swap" width="64" height="64">
+<img src="https://zcashswap.app/assets/logo/mark-192.png" alt="Zcash Swap" width="64" height="64">
 
-# zcash swap
+# Zcash Swap
 
 [zcashswap.app](https://zcashswap.app) swaps crypto with no KYC and no account. Pick two coins, enter the amount and your own receiving address, and you get a one-time deposit address. Once your coins arrive there, the other coin is paid to your wallet, usually within minutes.
 
 More than 600 coins and tokens on 69 networks can be swapped in any pair: BTC to ETH, USDT on Tron to SOL, ETH to XMR, USDC on Base to USDT on Ethereum. Sending a token on one chain and receiving it on another is a swap like any other, so the site doubles as a bridge. It began with Zcash, and every coin in the catalog can be swapped to and from ZEC.
 
-![How we work: you choose the coins, give your address and send one deposit; zcash swap lists routes and minimums, quotes, checks addresses, creates the swap and answers support; an exchange partner issues the deposit address, converts and sends the payout. Your coins never sit with zcash swap.](how-we-work.png)
+![How we work: you choose the coins, give your address and send one deposit; Zcash Swap lists routes and minimums, quotes, checks addresses, creates the swap and answers support; an exchange partner issues the deposit address, converts and sends the payout. Your coins never sit with Zcash Swap.](how-we-work.png)
 
 ## For AI agents
 
